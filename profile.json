@@ -2,10 +2,10 @@
   "app": {
     "latest_version": "1.0.1",
     "download_url": "https://github.com/abdelrahman26695/flowdl-profile/releases/download/v1.0.1/FlowDL.exe",
-    "sha256": "d3fd129431005b6dca1f91555a8ad2c59cb6206dc5a870c7eec699f69341e557",
+    "sha256": "aacb3e0b40d03ec7cd5d0b724f2f3dcf52f279ae642f17b697bac30c594454e0",
     "notes": {
-      "ar": "نسخة تجريبية للتحديث",
-      "en": "Update test version"
+      "ar": "أول نسخة، وتحت الاختبار",
+      "en": "First version, under testing"
     }
   },
   "links": [
