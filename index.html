@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowDL</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --text: #0f172a;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --accent-dk: #1d4ed8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+  h1 { font-size: 56px; margin: 0; color: var(--accent); }
+  p { color: var(--muted); font-size: 18px; margin: 12px 0 28px; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff;
+    text-decoration: none; padding: 15px 38px; border-radius: 10px;
+    font-weight: bold; font-size: 17px;
+  }
+  .btn:hover { background: var(--accent-dk); }
+  .ver { color: var(--muted); font-size: 14px; margin-top: 14px; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>FlowDL</h1>
+    <p>A simple Windows app for downloading videos and audio.</p>
+    <a class="btn" href="https://github.com/abdelrahman26695/flowdl-profile/releases/latest/download/FlowDL.exe">Download for Windows</a>
+    <div class="ver">First version, under testing</div>
+  </main>
+</body>
+</html>
